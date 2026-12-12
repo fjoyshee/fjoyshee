@@ -13,7 +13,7 @@ I write the specs, plan the delivery and report the numbers. I've been at Roxnor
 - [Rox Appointment Booking](https://wordpress.org/plugins/rox-appointment-booking/): 0→1 product lead, Free and Pro
 - MetForm AI and Form/Quiz Analytics PRDs for [MetForm](https://wordpress.org/plugins/metform/)
 - An MCP server spec that lets AI agents build pages safely, for ElementsKit and GutenKit
-- A KPI operating system for 9 products: sprint completion went from 53% to 69.5% (Jan to Apr 2026)
+- A KPI operating system for 9 products: item completion went from 53% to 69.5% (Jan to Apr 2026)
 
 **Portfolio, case studies and work samples:** [fjoyshee.github.io](https://fjoyshee.github.io)
 **LinkedIn:** [farha-jabin-oyshee](https://www.linkedin.com/in/farha-jabin-oyshee)
