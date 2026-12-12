@@ -2,7 +2,7 @@
 
 **Product Manager** with a project management and business analysis core · SaaS, ERP and AI products · Dhaka
 
-I write the specs, plan the delivery and report the numbers. I've been at Roxnor (WPMet) since Dec 2025, managing 13+ WordPress products. Before that I was a PM at Dinnova AG, and for 2.5 years a business analyst on ERP at Akij iBOS.
+I write the specs, plan the delivery and report the numbers. Most recently I managed 13+ WordPress products at Roxnor (WPMet), Dec 2025 to Nov 2026. Before that I was a PM at Dinnova AG, and for 2.5 years a business analyst on ERP at Akij iBOS.
 
 **2026 at a glance**
 - 160+ features shipped by my teams across 8 plugins, Jan to Nov 2026 (counted from public WordPress.org changelogs)
